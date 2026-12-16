@@ -1,6 +1,3 @@
-
-Lab strings
- · CPP
 #include <chrono>
 #include <fstream>
 #include <iomanip>
